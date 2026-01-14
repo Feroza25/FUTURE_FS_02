@@ -1,0 +1,11 @@
+npm run dev
+
+database mongodb compass 
+
+Click Create Database
+
+Fill:
+
+Database Name: spotifyDB
+
+Collection Name: playlists
